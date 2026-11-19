@@ -24,4 +24,3 @@ Displays registered locations from the database ordered by `x, y, z`.
 ## `/reore reload`
 
 Reloads `config.yml`, resets/restores active cooldowns via `cancelTicks(false)`, and reloads configuration, locale messages, database connection (if the database name changed), and registered locations.
-4. Configuration.
